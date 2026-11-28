@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "authority": "github_release_tag",
   "note": "当前一键安装正式目标。五个新版本均从正式Tag下载验证、无敏感数据。旧Tag保留但不是安装目标。污染版本1.1.7/1.2.9/1.0.5/1.1.0已REVOKED。",
-  "updated_at": "2026-11-28-P2-secure-rebuild",
+  "updated_at": "2026-11-29-GSC-v1.1.2",
   "skills": [
     {
       "id": "kuake-quarkclouddrive",
@@ -42,12 +42,13 @@
     },
     {
       "id": "global-skill-check",
-      "version": "1.1.1",
-      "tag": "global-skill-check-v1.1.1",
-      "package": "packages/global-skill-check/v1.1.1/global-skill-check-v1.1.1.zip",
-      "sha256": "93b7a5e38393e74c6366009e4ba18e278e331f01e2b0e380f780261a02950f93",
+      "version": "1.1.2",
+      "tag": "global-skill-check-v1.1.2",
+      "package": "packages/global-skill-check/v1.1.2/global-skill-check-v1.1.2.zip",
+      "sha256": "8a474c433df7209a57f2154b5f69f7733b6f5bdc77f1ce4305fa9d6bda7cb072",
       "checksums_status": "VERIFIED_FROM_TAG",
-      "checksums_file": "checksums.sha256"
+      "checksums_file": "checksums.sha256",
+      "checksums_sha256": "9f271c362f678c303bc3cfeb03f1f03d458e101d6f1290e1033617f07f1495fd"
     }
   ]
 }
