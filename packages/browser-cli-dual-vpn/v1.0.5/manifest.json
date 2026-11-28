@@ -1,0 +1,61 @@
+{
+  "id": "browser-cli-dual-vpn",
+  "name": "浏览器CLI双开VPN",
+  "version": "1.0.5",
+  "entry": "browser-cli.js",
+  "runtime": "node",
+  "minNodeVersion": "18.0.0",
+  "dependencies": {},
+  "platforms": [
+    "win32"
+  ],
+  "commands": [
+    "node browser-cli.js route <url|host>",
+    "node browser-cli.js open <url>",
+    "node browser-cli.js up [vpn|direct]",
+    "node browser-cli.js check [vpn|direct]",
+    "node browser-cli.js exit-ip [vpn|direct]",
+    "node browser-cli.js baseline [save|show]",
+    "node browser-cli.js down [vpn|direct|all]",
+    "node browser-cli.js status",
+    "node browser-cli.js selfcheck",
+    "node runtime/consultant.js ask <信息包>",
+    "node runtime/consultant.js fail <taskId> <method> <reason>",
+    "node runtime/consultant.js continuation-check",
+    "node scripts/check-version.js"
+  ],
+  "capabilities": [
+    "on-demand-dual-instance",
+    "egress-routing",
+    "network-isolation",
+    "cdp-control",
+    "pid-identity-verified-down",
+    "consultant-automation"
+  ],
+  "skill_id": "browser-cli-dual-vpn",
+  "schema_version": 2,
+  "data_policy": {
+    "preserve": [
+      "profiles/*",
+      "baseline.json",
+      "state.legacy-*.json"
+    ],
+    "migrate": [
+      "state.json (v1 三窗 -> v2 实例池，旧文件备份不复用)"
+    ],
+    "replace": [
+      "SKILL.md",
+      "manifest.json",
+      "browser-cli.js",
+      "cdpserver.mjs",
+      "launch-chrome.ps1",
+      "domain-routing.json",
+      "README.md",
+      "tests/*"
+    ],
+    "obsolete_managed_files": [
+      "9234 相关 chrome-9234.json / server-9234.log（备份后可不清理）"
+    ],
+    "migration_script": "browser-cli.js migrateStateIfNeeded()"
+  }
+}

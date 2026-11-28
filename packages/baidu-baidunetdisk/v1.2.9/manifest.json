@@ -1,0 +1,49 @@
+{
+  "id": "baidu-baidunetdisk",
+  "displayName": "百度网盘操作",
+  "displayNameEn": "Baidu Netdisk",
+  "version": "1.2.9",
+  "description": "百度网盘操作技能：上传、下载、分享、转存、删除。纯 Node 实现，零第三方依赖，不需要官方开放平台权限。",
+  "entry": "scripts/baidu-baidunetdisk.cjs",
+  "runtime": "node",
+  "minNodeVersion": "18.0.0",
+  "dependencies": {},
+  "platforms": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
+  "skillRoot": "/来自：WorkBuddy/baidu-baidunetdisk",
+  "license": "MIT",
+  "commands": [
+    "auth login --as <别名>",
+    "auth status [--as <别名>]",
+    "auth use <别名>",
+    "auth logout --as <别名>",
+    "auth list",
+    "list [路径]",
+    "mkdir <绝对路径>",
+    "upload <本地文件> --to <网盘目录>",
+    "download <网盘路径> --to <本地目录>",
+    "delete <绝对路径> [--recursive] --yes",
+    "share <网盘路径> [--period 0]",
+    "transfer <分享链接> --pwd <提取码> --to <目录>",
+    "verify",
+    "verify --deep --yes",
+    "selfcheck [--json]",
+    "node scripts/check-version.js"
+  ],
+  "capabilities": [
+    "auth",
+    "list",
+    "mkdir",
+    "rename",
+    "upload",
+    "download",
+    "delete",
+    "share",
+    "transfer",
+    "verify",
+    "selfcheck"
+  ]
+}

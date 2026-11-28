@@ -1,0 +1,21 @@
+{
+  "name": "baidu-baidunetdisk",
+  "version": "1.2.5",
+  "private": true,
+  "description": "Baidu Netdisk skill for WorkBuddy — pure Node, zero third-party dependencies",
+  "type": "commonjs",
+  "bin": {
+    "baidu-baidunetdisk": "scripts/baidu-baidunetdisk.cjs"
+  },
+  "scripts": {
+    "preflight": "node scripts/preflight.js",
+    "install-check": "node scripts/install.js",
+    "verify": "node scripts/verify.js",
+    "verify:deep": "node scripts/verify.js --deep --yes",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

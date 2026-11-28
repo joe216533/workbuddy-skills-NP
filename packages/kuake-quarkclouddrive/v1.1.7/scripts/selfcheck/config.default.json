@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "timezone": "Asia/Shanghai",
+  "self_check": {
+    "enabled": true,
+    "resource_version": "2026-11-27-v2-159publish"
+  },
+  "probe": {
+    "filename": "skill-self-check.txt",
+    "expected_size": 1024,
+    "expected_sha256": "3bc7a85307fdb80754f472747e8f552c286839f635d0daebf59d93c04ff84603"
+  },
+  "thresholds": {
+    "warn_free_bytes": 104857600,
+    "deny_free_bytes": 20971520
+  },
+  "providers": {
+    "baidu": {
+      "share_url": "https://pan.baidu.com/s/1fNAVBmzF-JQU1gaL4awoiQ",
+      "share_code": "umwn",
+      "archive_path": "/来自：WorkBuddy/baidu-baidunetdisk/自检归档-可删除"
+    },
+    "quark": {
+      "share_url": "https://pan.quark.cn/s/5f39e875a339",
+      "share_code": "",
+      "archive_path": "/来自：WorkBuddy/kuake-quarkclouddrive/自检归档-可删除"
+    }
+  },
+  "keep_rename": {
+    "enabled": true,
+    "pattern": "可删除_{date}_自检副本"
+  }
+}

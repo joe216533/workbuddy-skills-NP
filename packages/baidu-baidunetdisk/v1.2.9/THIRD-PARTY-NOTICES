@@ -1,0 +1,45 @@
+# 第三方代码与许可证声明
+
+## 结论：本技能零第三方运行时依赖
+
+`package.json` 的 `dependencies` 与 `devDependencies` 均为空。运行本技能不需要
+`npm install`，不需要任何编译产物，不需要任何预编译二进制文件。
+
+运行时只使用 Node.js 内置模块：
+
+| 内置模块 | 用途 |
+|-|-|
+| `node:fs` / `node:path` / `node:os` | 本地文件与路径 |
+| `node:crypto` | MD5（分片）、SHA256（完整性校验） |
+| `node:child_process` | 调起专用浏览器、Windows DPAPI / macOS 安全命令 |
+| `node:net` | 选取本地空闲调试端口 |
+| `node:stream` / `node:stream/promises` | 下载落盘 |
+| 全局 `fetch` / `FormData` / `Blob`（Node 18+ 内置） | 调用百度网页接口 |
+| 全局 `WebSocket`（Node 22+ 内置；Node 18/20 由 Chrome CDP 的 HTTP 接口兜底） | 与浏览器调试端口通信 |
+
+## 关于签名算法 `sign2`
+
+`src/api/signing.js` 里的 `sign2` 是按协议行为独立实现的 RC4 变体（256 字节 S 盒）。
+
+说明两点：
+
+1. 公开社区存在同算法的实现（例如 Go 语言的 baidupcs-go，采用 Apache-2.0 许可）。
+   本技能的 `sign2` 没有复制这些项目的代码，是按抓包观察到的行为自行编写的。
+2. **当前所有走通的接口都不需要 signature**，`sign2` 目前不被任何调用路径使用，
+   仅作为协议参考保留。如果未来接口变化导致需要签名，届时会在本文件补上对应许可文本。
+
+## 与百度官方的关系
+
+- 本技能不是百度官方产品，未获得百度官方背书。
+- 不使用百度开放平台 API、不使用官方 SDK、不申请 access_token。
+- 交互对象是百度网盘网页版自身使用的 HTTP 接口，鉴权依赖用户本人在浏览器里登录后产生的
+  Cookie（仅取 `BDUSS` 与 `STOKEN` 两个字段）。
+- 接口路径与参数属于协议事实；本技能不包含百度的任何专有源代码或二进制组件。
+
+## 如果以后引入第三方代码
+
+新增任何第三方代码或依赖时，必须：
+
+1. 在 `licenses/` 下放入对应许可证原文，文件名用 SPDX 标识（如 `MIT.txt`、`Apache-2.0.txt`）；
+2. 在本文件补一节，写明：组件名、版本、来源 URL、许可证、用途、是否修改；
+3. 通过 `node scripts/preflight.js` 校验，未放许可证文本一律不允许打包发布。

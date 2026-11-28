@@ -1,0 +1,11 @@
+{
+  "name": "feishu-readwrite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "飞书读写技能：本包轻量 CLI + 官方 lark-cli 后端，覆盖文档/多维表格/电子表格常用读写与回读验证。",
+  "main": "bin/feishu.js",
+  "scripts": {
+    "selfcheck": "node bin/feishu.js selfcheck",
+    "doctor": "node bin/feishu.js doctor"
+  }
+}

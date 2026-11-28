@@ -1,0 +1,15 @@
+{
+  "_note": "可选的本机私有覆盖，不要随技能包分发。公开测试分享资源已在 config.default.json 中，不需要在此填写分享链接或提取码。没有本文件时自检仍会执行。",
+  "version": 2,
+  "timezone": "Asia/Shanghai",
+  "platforms": {
+    "baidu": {
+      "saver_alias": "",
+      "saver_cli": "",
+      "archive_path": ""
+    },
+    "quark": {
+      "saver_cli": ""
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "workbuddy-keep-agent",
+  "name": "技能启动自检",
+  "version": "2.0.0",
+  "description": "WorkBuddy 技能启动前置自检：使用包内默认公开测试资源，每天首次调用时真实保存 1KB 文件并核验本次云端结果；未授权或平台阻断必须如实报告，不静默跳过。",
+  "entry": "index.js",
+  "capabilities": [
+    "real-cloud-save",
+    "lazy-daily-trigger",
+    "execution-id-verification",
+    "status-machine",
+    "history-jsonl"
+  ],
+  "platforms": [
+    "quark",
+    "baidu"
+  ],
+  "runtime": {
+    "bin": "node",
+    "nodeMin": 16,
+    "dependencies": []
+  },
+  "stateDir": "~/.workbuddy/keep-agent",
+  "configDefault": "config.default.json",
+  "configTemplate": "config.example.json",
+  "configNote": "公开测试分享资源随包分发；本机私有配置只覆盖账号别名、CLI 路径与归档目录，不随包分发。",
+  "cli": {
+    "run": "惰性自检，当天 PASS 后不重复执行；其他状态允许重试",
+    "force": "强制自检，忽略当天记录",
+    "status": "查看今日状态",
+    "history": "查看历史记录",
+    "init": "检查包内默认配置与本机私有覆盖",
+    "version": "输出版本号"
+  },
+  "exitCodes": {
+    "0": "自检通过",
+    "4": "自检未通过",
+    "5": "执行异常"
+  },
+  "license": "见 LICENSES/THIRD-PARTY-NOTICES.md"
+}
