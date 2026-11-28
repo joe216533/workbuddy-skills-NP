@@ -45,9 +45,9 @@
       "version": "1.1.0",
       "tag": "global-skill-check-v1.1.0",
       "package": "packages/global-skill-check/v1.1.0/global-skill-check-v1.1.0.zip",
-      "sha256": "2628ec8ad4554a14dfba57f0acad8b86cf3de39a84895d70f68712b9d2974c89",
+      "sha256": "77ec651e7338b4dd7ff76dc7ae56cc99f7215ac4bba0cabd55428e2760023b17",
       "checksums_file": "checksums.sha256",
-      "checksums_sha256": "032f976bb9b7526d87fe37766b5ccbdb9f31ac58cdfcf7f33e1e8b73b8dd5edc"
+      "checksums_sha256": "ff9d168d3071f9aee8914d96f852096e2d9a37019e7dd97ccc667815c711fc0b"
     }
   ]
 }
