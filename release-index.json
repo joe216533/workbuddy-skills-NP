@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "authority": "github_release_tag",
   "note": "机器可读版本与哈希索引。唯一版本权威是 GitHub 正式 Tag；sha256 为最终发布 ZIP 哈希，checksums_sha256 为包内文件清单哈希。禁止占位。",
-  "updated_at": "2026-11-28-v3-hash",
+  "updated_at": "2026-11-28-install-all-v1.1.0",
   "skills": [
     {
       "id": "kuake-quarkclouddrive",
@@ -42,12 +42,12 @@
     },
     {
       "id": "global-skill-check",
-      "version": "1.0.0",
-      "tag": "global-skill-check-v1.0.0",
-      "package": "packages/global-skill-check/v1.0.0/global-skill-check-v1.0.0.zip",
-      "sha256": "dcd2483346c4e5703c304c1bb7ef80c94e88bb035625b201cbc4727cfaf1a83c",
+      "version": "1.1.0",
+      "tag": "global-skill-check-v1.1.0",
+      "package": "packages/global-skill-check/v1.1.0/global-skill-check-v1.1.0.zip",
+      "sha256": "678a88e0f402fe3503944105a0f7db3ba7bf7b5c5a4ad295a05e69a47813fb15",
       "checksums_file": "checksums.sha256",
-      "checksums_sha256": "f294e775dc2d6d7feca5d4b52ec2ee3b9113424ad75dc5eea2f3d3273abd1ad0"
+      "checksums_sha256": "0b8d20e8d06675744fef2a5b9a4127c5b22c3cee97d0b59254fbbd2b0a510a18"
     }
   ]
 }
