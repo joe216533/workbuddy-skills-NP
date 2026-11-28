@@ -1,48 +1,53 @@
 {
   "schema_version": "1.0",
   "authority": "github_release_tag",
-  "note": "P1临时状态：指向旧Tag真实包，安装仍冻结；P2将切换至新版本。",
-  "updated_at": "2026-11-28-P1-restore-old-tag-truth",
+  "note": "当前一键安装正式目标。五个新版本均从正式Tag下载验证、无敏感数据。旧Tag保留但不是安装目标。污染版本1.1.7/1.2.9/1.0.5/1.1.0已REVOKED。",
+  "updated_at": "2026-11-28-P2-secure-rebuild",
   "skills": [
     {
       "id": "kuake-quarkclouddrive",
-      "version": "1.1.6",
-      "tag": "kuake-quarkclouddrive-v1.1.6",
-      "package": "packages/kuake-quarkclouddrive/v1.1.6/kuake-quarkclouddrive-v1.1.6.zip",
-      "sha256": "b5e7b071f7018bb7318c5fed9ffa1a8710782861cacc96df1682f0ec983f5d9d",
-      "checksums_status": "NOT_PRESENT_IN_OFFICIAL_PACKAGE"
+      "version": "1.1.8",
+      "tag": "kuake-quarkclouddrive-v1.1.8",
+      "package": "packages/kuake-quarkclouddrive/v1.1.8/kuake-quarkclouddrive-v1.1.8.zip",
+      "sha256": "c10165176fac48619b115a35a1a0186ba92203c970dac8980bada51e5818928e",
+      "checksums_status": "VERIFIED_FROM_TAG",
+      "checksums_file": "checksums.sha256"
     },
     {
       "id": "baidu-baidunetdisk",
-      "version": "1.2.8",
-      "tag": "baidu-baidunetdisk-v1.2.8",
-      "package": "packages/baidu-baidunetdisk/v1.2.8/baidu-baidunetdisk-v1.2.8.zip",
-      "sha256": "d8fa040fa7b129e2b431a1066fcad1e1ce0b8164268415d81048ccddd7814c0f",
-      "checksums_status": "NOT_PRESENT_IN_OFFICIAL_PACKAGE"
+      "version": "1.2.10",
+      "tag": "baidu-baidunetdisk-v1.2.10",
+      "package": "packages/baidu-baidunetdisk/v1.2.10/baidu-baidunetdisk-v1.2.10.zip",
+      "sha256": "a71ebcf3b6f8c4d629ce254b63fed15350d2bbc30f5bc43c219f46f840354c05",
+      "checksums_status": "VERIFIED_FROM_TAG",
+      "checksums_file": "checksums.sha256"
     },
     {
       "id": "browser-cli-dual-vpn",
-      "version": "1.0.4",
-      "tag": "browser-cli-dual-vpn-v1.0.4",
-      "package": "packages/browser-cli-dual-vpn/v1.0.4/browser-cli-dual-vpn-v1.0.4.zip",
-      "sha256": "0f5ef515be152f99aa54d2ed7ee267b576542395020682e38c46b1d1e5ea65f8",
-      "checksums_status": "NOT_PRESENT_IN_OFFICIAL_PACKAGE"
+      "version": "1.0.6",
+      "tag": "browser-cli-dual-vpn-v1.0.6",
+      "package": "packages/browser-cli-dual-vpn/v1.0.6/browser-cli-dual-vpn-v1.0.6.zip",
+      "sha256": "739967061df132c37c0e4b6da8e1eef3e3fb477e31f2eac5a7e9939158cc1449",
+      "checksums_status": "VERIFIED_FROM_TAG",
+      "checksums_file": "checksums.sha256"
     },
     {
       "id": "feishu-readwrite",
-      "version": "1.0.4",
-      "tag": "feishu-readwrite-v1.0.4",
-      "package": "packages/feishu-readwrite/v1.0.4/feishu-readwrite-v1.0.4.zip",
-      "sha256": "958a993e270a3f5bdc1dee0fc2f6bb1012743c33f529360f44337513bfa835a8",
-      "checksums_status": "NOT_PRESENT_IN_OFFICIAL_PACKAGE"
+      "version": "1.0.6",
+      "tag": "feishu-readwrite-v1.0.6",
+      "package": "packages/feishu-readwrite/v1.0.6/feishu-readwrite-v1.0.6.zip",
+      "sha256": "34e7f281c1732ced4c7531061f12e6cf36e4ea044d8ac0a6cc40f290f9d1d1d7",
+      "checksums_status": "VERIFIED_FROM_TAG",
+      "checksums_file": "checksums.sha256"
     },
     {
       "id": "global-skill-check",
-      "version": "1.0.0",
-      "tag": "global-skill-check-v1.0.0",
-      "package": "packages/global-skill-check/v1.0.0/global-skill-check-v1.0.0.zip",
-      "sha256": "3e189c894edf09b73d2d33632fe24c51f3592467127ec55a3f486a16e007083c",
-      "checksums_status": "NOT_PRESENT_IN_OFFICIAL_PACKAGE"
+      "version": "1.1.1",
+      "tag": "global-skill-check-v1.1.1",
+      "package": "packages/global-skill-check/v1.1.1/global-skill-check-v1.1.1.zip",
+      "sha256": "93b7a5e38393e74c6366009e4ba18e278e331f01e2b0e380f780261a02950f93",
+      "checksums_status": "VERIFIED_FROM_TAG",
+      "checksums_file": "checksums.sha256"
     }
   ]
 }

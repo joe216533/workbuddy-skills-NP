@@ -5,11 +5,47 @@
   "authority": "00C",
   "note": "机器可读的技能管理清单，对应 00C 唯一目录指南。安装顺序固定；新增技能追加在末尾。正式版本与哈希从 release-index.json 读取。",
   "install_order": [
-    { "position": 1, "skill_id": "kuake-quarkclouddrive", "display_name": "夸克网盘", "purpose": "上传/转存/下载/分享，SHA256 校验" },
-    { "position": 2, "skill_id": "baidu-baidunetdisk", "display_name": "百度网盘", "purpose": "上传/下载/分享/转存/受限删除" },
-    { "position": 3, "skill_id": "browser-cli-dual-vpn", "display_name": "浏览器CLI双开VPN", "purpose": "VPN/DIRECT 双出口浏览器实例" },
-    { "position": 4, "skill_id": "feishu-readwrite", "display_name": "飞书读写", "purpose": "飞书文档/表格/多维表格读写" },
-    { "position": 5, "skill_id": "global-skill-check", "display_name": "全局技能自查", "purpose": "统一自查与批量安装入口" }
+    {
+      "position": 1,
+      "skill_id": "kuake-quarkclouddrive",
+      "display_name": "夸克网盘",
+      "purpose": "上传/转存/下载/分享，SHA256 校验",
+      "version": "1.1.8",
+      "target_version": "1.1.8"
+    },
+    {
+      "position": 2,
+      "skill_id": "baidu-baidunetdisk",
+      "display_name": "百度网盘",
+      "purpose": "上传/下载/分享/转存/受限删除",
+      "version": "1.2.10",
+      "target_version": "1.2.10"
+    },
+    {
+      "position": 3,
+      "skill_id": "browser-cli-dual-vpn",
+      "display_name": "浏览器CLI双开VPN",
+      "purpose": "VPN/DIRECT 双出口浏览器实例",
+      "version": "1.0.6",
+      "target_version": "1.0.6"
+    },
+    {
+      "position": 4,
+      "skill_id": "feishu-readwrite",
+      "display_name": "飞书读写",
+      "purpose": "飞书文档/表格/多维表格读写",
+      "version": "1.0.6",
+      "target_version": "1.0.6"
+    },
+    {
+      "position": 5,
+      "skill_id": "global-skill-check",
+      "display_name": "全局技能自查",
+      "purpose": "统一自查与批量安装入口",
+      "version": "1.1.1",
+      "target_version": "1.1.1"
+    }
   ],
-  "deprecated": []
+  "deprecated": [],
+  "updated_at": "2026-11-28-P2-secure-rebuild"
 }
