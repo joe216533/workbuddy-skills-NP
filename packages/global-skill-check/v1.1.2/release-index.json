@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "authority": "github_release_tag",
+  "note": "包内索引已同步至当前正式版本基准，与仓库根 release-index 一致。",
+  "updated_at": "2026-11-29-GSC-v1.1.2-synced",
+  "skills": [
+    {
+      "id": "kuake-quarkclouddrive",
+      "version": "1.1.8",
+      "tag": "kuake-quarkclouddrive-v1.1.8",
+      "package": "packages/kuake-quarkclouddrive/v1.1.8/kuake-quarkclouddrive-v1.1.8.zip",
+      "sha256": "c10165176fac48619b115a35a1a0186ba92203c970dac8980bada51e5818928e",
+      "checksums_file": "checksums.sha256",
+      "checksums_sha256": ""
+    },
+    {
+      "id": "baidu-baidunetdisk",
+      "version": "1.2.10",
+      "tag": "baidu-baidunetdisk-v1.2.10",
+      "package": "packages/baidu-baidunetdisk/v1.2.10/baidu-baidunetdisk-v1.2.10.zip",
+      "sha256": "a71ebcf3b6f8c4d629ce254b63fed15350d2bbc30f5bc43c219f46f840354c05",
+      "checksums_file": "checksums.sha256",
+      "checksums_sha256": ""
+    },
+    {
+      "id": "browser-cli-dual-vpn",
+      "version": "1.0.6",
+      "tag": "browser-cli-dual-vpn-v1.0.6",
+      "package": "packages/browser-cli-dual-vpn/v1.0.6/browser-cli-dual-vpn-v1.0.6.zip",
+      "sha256": "739967061df132c37c0e4b6da8e1eef3e3fb477e31f2eac5a7e9939158cc1449",
+      "checksums_file": "checksums.sha256",
+      "checksums_sha256": ""
+    },
+    {
+      "id": "feishu-readwrite",
+      "version": "1.0.6",
+      "tag": "feishu-readwrite-v1.0.6",
+      "package": "packages/feishu-readwrite/v1.0.6/feishu-readwrite-v1.0.6.zip",
+      "sha256": "34e7f281c1732ced4c7531061f12e6cf36e4ea044d8ac0a6cc40f290f9d1d1d7",
+      "checksums_file": "checksums.sha256",
+      "checksums_sha256": ""
+    },
+    {
+      "id": "global-skill-check",
+      "version": "1.1.2",
+      "tag": "global-skill-check-v1.1.2",
+      "package": "packages/global-skill-check/v1.1.2/global-skill-check-v1.1.2.zip",
+      "sha256": "93b7a5e38393e74c6366009e4ba18e278e331f01e2b0e380f780261a02950f93",
+      "checksums_file": "checksums.sha256",
+      "checksums_sha256": ""
+    }
+  ]
+}
