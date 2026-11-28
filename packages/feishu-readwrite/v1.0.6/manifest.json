@@ -1,0 +1,38 @@
+{
+  "id": "feishu-readwrite",
+  "name": "飞书读写技能",
+  "version": "1.0.6",
+  "entry": "bin/feishu.js",
+  "runtime": "node",
+  "minNodeVersion": "18.0.0",
+  "dependencies": {},
+  "externalDependencies": [
+    {
+      "name": "lark-cli",
+      "version": ">=1.0.98",
+      "type": "official-global-cli",
+      "reason": "飞书官方 CLI，负责实际 API 调用"
+    }
+  ],
+  "platforms": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
+  "commands": [
+    "node bin/feishu.js selfcheck",
+    "node bin/feishu.js doctor",
+    "node bin/feishu.js cli <lark-cli 参数...>",
+    "node bin/feishu.js verify-doc <URL> <文本>",
+    "node bin/feishu.js verify-cell <token> <range> <值...>",
+    "node scripts/check-version.js"
+  ],
+  "capabilities": [
+    "docs-readwrite",
+    "base-readwrite",
+    "sheets-readwrite",
+    "drive-basic",
+    "selfcheck",
+    "consultant-rules"
+  ]
+}

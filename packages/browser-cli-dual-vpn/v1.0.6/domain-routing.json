@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "note": "v1.0.2 按需双实例域名出口映射。严格域名边界匹配（host 等于规则或以点+规则结尾）。未知域名不猜测，询问老板后由老板确认再加入。",
+  "rules": {
+    "vpn": [
+      "chatgpt.com",
+      "openai.com",
+      "gemini.google.com",
+      "google.com",
+      "github.com",
+      "githubusercontent.com"
+    ],
+    "direct": [
+      "xiaohongshu.com",
+      "xhslink.com",
+      "quark.cn",
+      "pan.quark.cn",
+      "baidu.com"
+    ]
+  },
+  "unknown": "ask"
+}

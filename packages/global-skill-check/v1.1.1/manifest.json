@@ -1,0 +1,26 @@
+{
+  "skill_id": "global-skill-check",
+  "name": "全局技能自查",
+  "version": "1.1.1",
+  "description": "全局技能自查与一键批量安装入口。触发口令【全局技能自查】只读；【一键安装/更新全部自建技能】授权批量安装。",
+  "entry": "SKILL.md",
+  "capabilities": [
+    "global-version-check",
+    "readonly"
+  ],
+  "commands": [
+    "node scripts/check-all.js",
+    "node scripts/check-all.js --json",
+    "node scripts/install-all.js",
+    "node scripts/install-all.js --apply"
+  ],
+  "requires": {
+    "bins": [
+      "node"
+    ],
+    "nodeMin": 16
+  },
+  "platform": "workbuddy",
+  "source": "github",
+  "repository": "joe216533/workbuddy-skills-NP"
+}
