@@ -26,8 +26,8 @@
       "skill_id": "browser-cli-dual-vpn",
       "display_name": "浏览器CLI双开VPN",
       "purpose": "VPN/DIRECT 双出口浏览器实例",
-      "version": "1.0.6",
-      "target_version": "1.0.6"
+      "version": "1.1.0",
+      "target_version": "1.1.0"
     },
     {
       "position": 4,
@@ -47,5 +47,5 @@
     }
   ],
   "deprecated": [],
-  "updated_at": "2026-11-28-P2-secure-rebuild"
+  "updated_at": "2026-11-29-browser-v1.1.0"
 }
