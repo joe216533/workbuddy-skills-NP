@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "authority": "github_release_tag",
   "note": "当前一键安装正式目标。五个新版本均从正式Tag下载验证、无敏感数据。旧Tag保留但不是安装目标。污染版本1.1.7/1.2.9/1.0.5/1.1.0已REVOKED。",
-  "updated_at": "2026-11-29-browser-v1.1.1",
+  "updated_at": "2026-11-29-browser-v1.1.2",
   "skills": [
     {
       "id": "kuake-quarkclouddrive",
@@ -24,13 +24,13 @@
     },
     {
       "id": "browser-cli-dual-vpn",
-      "version": "1.1.1",
-      "tag": "browser-cli-dual-vpn-v1.1.1",
-      "package": "packages/browser-cli-dual-vpn/v1.1.1/browser-cli-dual-vpn-v1.1.1.zip",
-      "sha256": "e70d60860b11a073fd04485def24c7cc4948f5c55bcdd7da833ca5613b0026f1",
+      "version": "1.1.2",
+      "tag": "browser-cli-dual-vpn-v1.1.2",
+      "package": "packages/browser-cli-dual-vpn/v1.1.2/browser-cli-dual-vpn-v1.1.2.zip",
+      "sha256": "9d807c96cafe83c9da2ce53f6dfaa3bd2e5a937f667e5f8ac635556fda58f4d1",
       "checksums_status": "VERIFIED_FROM_TAG",
       "checksums_file": "checksums.sha256",
-      "checksums_sha256": "890f8f34fac1c8d2d7d46bf43db35fe4d90bfb31ce12b452ab01070a08f45618"
+      "checksums_sha256": "286bff56fe0ec1b95605115cdca2219d984441e44f474fb424d0b71f7141d1a1"
     },
     {
       "id": "feishu-readwrite",
