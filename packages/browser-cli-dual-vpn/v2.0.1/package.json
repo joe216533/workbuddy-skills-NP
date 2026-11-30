@@ -1,0 +1,13 @@
+{
+  "name": "browser-cli-dual-vpn",
+  "version": "2.0.1",
+  "private": true,
+  "description": "浏览器CLI双开VPN：国内直连窗与境外代理窗并行，网络出口隔离；含CDP浏览器控制与顾问协作自动化。",
+  "main": "browser-cli.js",
+  "scripts": {
+    "up": "node browser-cli.js up",
+    "check": "node browser-cli.js check",
+    "selfcheck": "node browser-cli.js selfcheck",
+    "down": "node browser-cli.js down"
+  }
+}
