@@ -1,3 +1,5 @@
 *.zip binary
 *.sha256 text eol=lf
 *.md text eol=lf
+packages/browser-cli-dual-vpn/v2.0.1/** text eol=lf
+packages/browser-cli-dual-vpn/v2.0.1/**/*.zip binary
