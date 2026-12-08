@@ -50,6 +50,15 @@
       "checksums_status": "VERIFIED_FROM_TAG",
       "checksums_file": "checksums.sha256",
       "checksums_sha256": "9f271c362f678c303bc3cfeb03f1f03d458e101d6f1290e1033617f07f1495fd"
+    },
+    {
+      "id": "doubao-file-url",
+      "version": "1.0.0",
+      "tag": "doubao-file-url-v1.0.0",
+      "package": "packages/doubao-file-url/v1.0.0/doubao-file-url-v1.0.0.zip",
+      "sha256": "76763b1e49f9980feb5c043be67c6b35ba3e01f97b67e92c4a015ed26cc0f189",
+      "checksums_status": "VERIFIED_FROM_TAG",
+      "checksums_file": "checksums.sha256"
     }
   ]
 }
